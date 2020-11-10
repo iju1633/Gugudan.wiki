@@ -6,13 +6,6 @@
 //이 요구사항은 앞의 실습을 소화했으면 구현할 수 있기 때문에 생략한다.
 
 import java.util.Scanner;
-
-
-
-```
-```
-```
-```
 public class Gugudan {
 	
 	public static void main(String[] args) {
